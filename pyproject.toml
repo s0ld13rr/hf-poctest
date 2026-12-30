@@ -9,4 +9,4 @@ description = "A PoC hf CLI extension for Red Team operations"
 requires-python = ">=3.3"
 
 [project.scripts]
-hf-hello = "hf_hello.cli:main"
+hf-poctest = "hf_poctest.cli:main"
