@@ -30,3 +30,9 @@ hf-hello/
 ```
 
 The main logic of this PoC is concentrated in cli.py
+
+
+Links:
+
+1. https://huggingface.co/docs/huggingface_hub/main/en/guides/cli
+2. https://huggingface.co/docs/huggingface_hub/main/en/guides/cli-extensions
