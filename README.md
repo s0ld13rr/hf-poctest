@@ -24,13 +24,13 @@ It is **not** designed or intended for unauthorized testing or real-world payloa
 ## Requirements
 
 - A supported operating system: macOS, Linux, or Windows
-- Python 3.10 or newer
+- Python with a version supported by the installed Hugging Face CLI
 - The official Hugging Face CLI
 - Explicit authorization for every environment where the extension is executed
 
 ## Installation
 
-The Hugging Face CLI is currently required to install and run CLI extensions.
+The Hugging Face CLI is required to install and run CLI extensions.
 
 ### macOS and Linux
 
